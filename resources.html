@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Resources | Flagship Bookkeeping, Inc.</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/favicon.png">
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#07182b',
+              900: '#0c2340',
+              800: '#0f335b',
+              700: '#17477c',
+              600: '#235e9f',
+              100: '#e5effa',
+              50: '#f0f6fc',
+            },
+            accent: {
+              500: '#d97706',
+              600: '#b45309',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .card-hover-effect {
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .card-hover-effect:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 20px 25px -5px rgba(12, 35, 64, 0.08), 0 10px 10px -5px rgba(12, 35, 64, 0.04);
+    }
+  </style>
+</head>
+<body class="bg-[#fafbfc] text-slate-800 font-sans antialiased selection:bg-navy-700 selection:text-white flex flex-col min-h-screen">
+
+  <!-- ================= TOP BRAND BANNER ================= -->
+  <header class="bg-navy-900 border-b border-navy-800 text-white sticky top-0 z-40 backdrop-blur-md bg-opacity-95 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo / Title -->
+        <div class="flex flex-col">
+          <a href="index.html" class="font-display font-extrabold text-xl sm:text-2xl tracking-tight text-white flex items-center gap-2">
+            <!-- Maritime / Compass / Anchor icon SVG -->
+            <svg class="w-6 h-6 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2v20m0-20l4 4m-4-4l-4 4M4 14a8 8 0 0016 0"></path>
+            </svg>
+            <span>Flagship Bookkeeping<span class="text-sky-400">, Inc.</span></span>
+          </a>
+          <span class="text-xs sm:text-sm font-medium tracking-wide text-sky-200/90 italic">
+            Specializing in QuickBooks Cleanup &amp; Consulting
+          </span>
+        </div>
+
+        <!-- Right Navigation Links -->
+        <nav class="flex items-center gap-5 sm:gap-6">
+          <a href="index.html#about" class="text-sm font-medium text-sky-200 hover:text-white transition">
+            About
+          </a>
+          <a href="index.html#services" class="text-sm font-medium text-sky-200 hover:text-white transition">
+            Services
+          </a>
+          <a href="resources.html" class="text-sm font-semibold text-white border-b-2 border-sky-400 pb-0.5">
+            Business Resources
+          </a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-grow">
+    <!-- ================= PAGE HEADER BANNER ================= -->
+    <section class="bg-navy-900 text-white py-14 sm:py-20 border-b border-navy-800">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-navy-950/60 border border-white/15 text-xs font-semibold text-sky-200 uppercase tracking-widest mb-4">
+          Reference Library
+        </div>
+        <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white mb-3">
+          Business Resources
+        </h1>
+        <p class="text-base sm:text-lg text-sky-100/90 max-w-2xl leading-relaxed">
+          Additional resources will be added periodically.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= RESOURCES LIST SECTION ================= -->
+    <section class="py-16 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="space-y-6">
+
+        <!-- ========== RESOURCE ITEM 1 (COPY THIS BLOCK TO ADD NEW RESOURCES) ========== -->
+        <article class="bg-white rounded-2xl border border-slate-200/90 shadow-sm p-6 sm:p-8 card-hover-effect flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+          <div class="space-y-2 max-w-2xl">
+            <div class="flex items-center gap-2.5 text-xs font-semibold text-sky-700 uppercase tracking-wider">
+              <span class="px-2.5 py-0.5 rounded bg-navy-50 text-navy-800 border border-navy-100">Reference Guide</span>
+              <span class="text-slate-400">•</span>
+              <span class="text-slate-500 font-medium normal-case">Reviewed December 10, 2026</span>
+            </div>
+            
+            <h2 class="font-display font-bold text-xl sm:text-2xl text-navy-950">
+              Massachusetts Annual Reports
+            </h2>
+            
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              Filing requirements, official resources and important considerations beyond the filing itself.
+            </p>
+          </div>
+
+          <div class="flex-shrink-0">
+            <a href="resources/2026-12-10_Massachusetts_Annual_Reports.pdf" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-navy-800 hover:bg-navy-700 text-white font-semibold text-sm transition-all duration-200 shadow-sm hover:shadow">
+              <svg class="w-5 h-5 text-sky-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+              </svg>
+              <span>View PDF (2 pages)</span>
+            </a>
+          </div>
+        </article>
+        <!-- ========== END RESOURCE ITEM 1 ========== -->
+
+      </div>
+
+      <!-- Informational Note -->
+      <div class="mt-12 pt-6 border-t border-slate-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs text-slate-500">
+        <p>Resources are provided for general informational purposes only and do not constitute legal, tax, or insurance advice.</p>
+        <a href="index.html" class="text-navy-800 hover:text-sky-700 font-semibold inline-flex items-center gap-1 flex-shrink-0">
+          <span>&larr; Back to Home</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-navy-950 text-slate-400 border-t border-navy-900 py-10 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+        <div>
+          <div class="text-white font-display font-bold text-base tracking-wide flex items-center justify-center md:justify-start gap-2">
+            <svg class="w-5 h-5 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2v20m0-20l4 4m-4-4l-4 4M4 14a8 8 0 0016 0"></path>
+            </svg>
+            Flagship Bookkeeping, Inc.
+          </div>
+          <p class="text-xs text-slate-400 mt-1">Specializing in QuickBooks Cleanup &amp; Consulting</p>
+        </div>
+
+        <div class="text-xs text-slate-400">
+          &copy; <span id="currentYear"></span> Flagship Bookkeeping, Inc. All rights reserved.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
